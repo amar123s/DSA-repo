@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/amar123s/DSA-repo/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/amar123s/DSA-repo/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/amar123s/DSA-repo/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/amar123s/DSA-repo/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/amar123s/DSA-repo/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/amar123s/DSA-repo/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/amar123s/DSA-repo/tree/master/0042-trapping-rain-water) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/amar123s/DSA-repo/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/amar123s/DSA-repo/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/amar123s/DSA-repo/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/amar123s/DSA-repo/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/amar123s/DSA-repo/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/amar123s/DSA-repo/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/amar123s/DSA-repo/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -140,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/amar123s/DSA-repo/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/amar123s/DSA-repo/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/amar123s/DSA-repo/tree/master/0048-rotate-image) |
 | [0079-word-search](https://github.com/amar123s/DSA-repo/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/amar123s/DSA-repo/tree/master/0200-number-of-islands) |
@@ -435,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/amar123s/DSA-repo/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/amar123s/DSA-repo/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/amar123s/DSA-repo/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/amar123s/DSA-repo/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/amar123s/DSA-repo/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/amar123s/DSA-repo/tree/master/0046-permutations) |
@@ -518,6 +522,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/amar123s/DSA-repo/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/amar123s/DSA-repo/tree/master/0051-n-queens) |
 ## String Matching
 |  |
@@ -539,4 +544,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/amar123s/DSA-repo/tree/master/0005-longest-palindromic-substring) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/amar123s/DSA-repo/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
